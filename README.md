@@ -44,12 +44,17 @@ edsports-landing/
 - **Favicon:** o projeto não tem ícone. Será definido junto da identidade visual.
 - **Textos institucionais:** a descrição detalhada dos serviços depende de conteúdo final aprovado.
 
+## Página publicada
+
+<https://edersongf.github.io/Projeto-EDSports-Landing-Page/>
+
 ## Estado atual
 
-- Layout responsivo com breakpoint em 760px. Os testes visuais em 360px, 768px e 1280px ainda não foram executados no navegador.
+- Layout responsivo com breakpoint em 760px. Verificado em navegador real na largura de desktop (1000px): sem rolagem horizontal, sem erro de console, sem requisição quebrada. O breakpoint móvel (até 760px) foi conferido no CSS e o comportamento do menu foi exercitado por script (abre, fecha e atualiza `aria-expanded`/`aria-label`); **a conferência visual em 360px ainda depende de um aparelho ou janela estreita**.
 - Menu com `aria-expanded`, `aria-label` e foco visível; `prefers-reduced-motion` respeitado.
-- Open Graph (`og:type`, `og:title`, `og:description`, `og:url`, `og:image`, `og:locale`) e `twitter:card` configurados no `<head>`. A URL de `og:image` só responde depois que a versão atual for publicada.
-- A versão publicada no GitHub Pages pode estar desatualizada em relação a este diretório.
+- Open Graph (`og:type`, `og:title`, `og:description`, `og:url`, `og:image`, `og:locale`) e `twitter:card` configurados no `<head>`, já servidos pela versão publicada. A imagem de `og:image` responde 200 (1376×742 px).
+- Lighthouse na página publicada: **acessibilidade 100, boas práticas 100, SEO 100**.
+- A versão publicada acompanha este diretório (commit `34b881e` em `main`).
 
 ## Observações
 
